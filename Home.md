@@ -2,7 +2,7 @@
 ### Shop 45 products insecurely and hassle-free 
 
 ## Products
-Yeah like I'm going to list them all. Just go on the website you lazy fucking doughnut.
+Yeah like I'm going to list them all. Just go on the website you lazy fucking doughnut. _(no we don't sell those)_
 
 ***
 
